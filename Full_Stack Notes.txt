@@ -1,0 +1,842 @@
+HTML NOTES (FULL)
+=================
+
+1. HTML is a web-development programming language used to create static websites, e.g.: youtube, cricbuzz and klu erp.
+
+2. The structure of an HTML Program :
+	i. HTML Program is a collection of different "Tags".
+	ii. Every tag must have/maintain "open" and "close" tags.
+		e.g.: <html>....open tag
+		      </html>....this is the closed tag
+		      ---------------------------------
+		      <head>
+		      </head>
+		      ---------------------------------
+		Exceptions are self-closing tags such as <br>, <hr>, <img>, <meta>, <link>, <input>.
+
+	iii. Structure of the Program:
+
+		<!DOCTYPE html>
+
+		<html lang="en">
+
+		<head>
+			<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<title>My Page</title>
+		</head>
+
+		<body>
+
+		----------------
+		--------------------
+		-----------------------
+		-------------
+
+		</body>
+		</html>
+
+	iv. Parts of the skeleton:
+		<!DOCTYPE html>...Declares an HTML5 document. Must be the first line.
+		<html>............Root element. lang="en" names the language.
+		<head>............Hidden information: title, meta data, CSS and script links.
+		<meta charset>....Character encoding, so symbols like ₹ and é show correctly.
+		<meta viewport>...Makes the page fit phone screens.
+		<meta description>Text shown in search results.
+		<title>...........Text shown on the browser tab.
+		<link>............Connects an external CSS file.
+		<style>...........Internal CSS.
+		<script>..........JavaScript code or a link to a JavaScript file.
+		<body>............Everything visible on the page.
+
+	v. Comments: <!-- this is a comment --> (ignored by the browser)
+
+-----------------------------------------------------------------------------
+
+3. Various Tags used in web-development:
+
+	Heading Tags:
+
+		<h1></h1>
+		<h2></h2>
+		<h3></h3>
+		<h4></h4>
+		<h5></h5>
+		<h6></h6>
+
+	e.g.:	<h1>Full stack web development</h1>
+		<h3>Sub heading</h3>
+
+	Use only one <h1> per page.
+
+	-------------------------------------------
+	To display group of lines and paragraphs:
+
+	<p></p>
+	e.g.: my name is Sib, I am from btech-cse branch
+	<p>my name is Sib, I am from btech-cse branch</p>
+
+	-------------------------------------------
+	<br>...break tag or self ended tag
+	e.g.: <p>my name is Sib,<br>I am from btech-cse branch</p>
+
+	<hr>...empty/void tag used for giving a distinct space between content
+
+	-------------------------------------------
+	Preformatted text:
+
+	<pre></pre>...keeps spacing and line breaks exactly as typed.
+	e.g.:
+		<pre>
+		Name      Marks
+		Sibaram   95
+		Anusha    88
+		</pre>
+
+	-------------------------------------------
+	Quotations:
+
+	<blockquote cite="link"></blockquote>...long quotation, shown indented.
+	<q></q>.........................short inline quotation, quote marks added automatically.
+	<cite></cite>...................title of a work (book, film, article), shown in italics.
+
+	e.g.:
+		<blockquote cite="https://example.com">
+			<p>Simplicity is the ultimate sophistication.</p>
+		</blockquote>
+		<p>She said <q>HTML is easy</q>.</p>
+		<p>I am reading <cite>The Pragmatic Programmer</cite>.</p>
+
+	-------------------------------------------
+	Address:
+
+	<address></address>...contact information of the author or organisation.
+	e.g.:
+		<address>
+			Written by Sibaram Panda<br>
+			solsticeworks00@gmail.com
+		</address>
+
+	-------------------------------------------
+	Table Tags:
+
+		<table>...Create a table
+		<tr>...Insert Rows
+		<td>...Insert Data
+		<th>...Insert Table Headings
+
+		Extra table tags:
+		<caption>...title of the table
+		<thead>.....header section
+		<tbody>.....main body rows
+		<tfoot>.....footer row
+
+	-------------------------------------------
+	##Example:
+	Write an HTML program to display an employee table with the following details:
+		empid
+		empname
+		empsalary
+		empimage
+		edit
+		delete
+
+	SolN:
+	<table>......</table>
+	<tr>....</tr>.....Table row
+	<th>....</th>......Table Heading
+	<td>.....</td>.....Table Data
+
+	<!DOCTYPE html>
+	<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Employee Table</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+	</head>
+	<body>
+		<h1 style="text-align: center;"><mark>Employee Table</mark></h1>
+		<table border="1" cellpadding="10" cellspacing="10" style="text-align: center;">
+			<tr>
+				<th>EmployeeID</th>
+				<th>EmployeeName</th>
+				<th>EmployeeSalary</th>
+				<th>EmployeeIMG</th>
+				<th>Edit</th>
+				<th>Delete</th>
+			</tr>
+			<tr>
+				<td>6620</td>
+				<td>Gopi</td>
+				<td><i class="fas fa-rupee-sign"></i> 1000</td>
+				<td><img src="image.jpg" alt="Not Found" width="50px" height="50px"></td>
+				<td><i class="fas fa-edit"></i> Edit</td>
+				<td><i class="fas fa-trash"></i> Delete</td>
+			</tr>
+		</table>
+	</body>
+	</html>
+
+	Merging cells:
+		colspan="2"...spans 2 columns
+		rowspan="2"...spans 2 rows
+	e.g.:
+		<tr><th colspan="2">Full Name</th></tr>
+		<tr><td rowspan="2">Morning</td><td>Maths</td></tr>
+		<tr><td>Physics</td></tr>
+
+-------------------------------------------
+Image Tag :
+
+After creating the folder, place an image into the folder.
+After pasting, check the name of the image with its extension.
+How to display an image on webpage?
+SYNTAX-
+<img src="nameoftheimage along with extension" alt="not found" width="50px" height="50px">
+e.g.: <img src="eximage.jpg" alt="not found" width="50px" height="50px">
+
+	alt...shown if the image fails to load, and read by screen readers.
+	loading="lazy"...loads the image only when it is near the screen.
+
+	Figure with caption:
+	<figure>
+		<img src="image.jpg" alt="A robot face" width="200">
+		<figcaption>Fig 1: A robot face painting</figcaption>
+	</figure>
+
+Note: the original notes had a comma and a typo (hright). Attributes are separated by spaces.
+
+----------------------------------------------------------------------------------------
+To Put Symbols & Signs :-
+
+Go to font awesome cdn and copy a style :
+e.g.: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+
+Paste it inside <head> as a <link>, then use icon classes:
+	<i class="fas fa-edit"></i> Edit
+	<i class="fas fa-trash"></i> Delete
+	<i class="fas fa-rupee-sign"></i> 1000
+
+The icons only show when the link is present and the internet is connected.
+
+----------------------------------------------------------------------------------------
+Anchor Tag :
+
+	<a href="link">..............</a>
+
+	Extra link attributes:
+	target="_blank"...opens in a new tab
+	href="#contact"...jumps to the element with id="contact"
+	href="mailto:solsticeworks00@gmail.com"...opens email
+	href="tel:+919999999999"...calls the number
+	download...downloads the file
+
+	e.g.:
+		<a href="https://www.klu.ac.in" target="_blank">KL University</a>
+		<a href="notes.pdf" download>Download notes</a>
+
+----------------------------------------------------------------------------------------
+Mark Tag :
+
+Highlights the Text.
+<mark>...........</mark>
+
+----------------------------------------------------------------------------------------
+Audio and Video:
+
+	<video width="400" controls>
+		<source src="lecture.mp4" type="video/mp4">
+		Your browser does not support video.
+	</video>
+
+	<audio controls>
+		<source src="song.mp3" type="audio/mpeg">
+	</audio>
+
+	controls...shows play and pause buttons.
+
+----------------------------------------------------------------------------------------
+IFrame tag :
+
+<iframe>......</iframe>  <------This Tag is automatically copied from any share link's "Embed Copy".
+e.g.:
+    <iframe src="https://www.google.com/maps/embed?pb=..." width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+	YouTube example:
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video player" allowfullscreen></iframe>
+
+------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
+CSS NOTES (FULL)
+=================
+
+# What is CSS?
+-> Cascading Style Sheets are used to beautify the HTML pages.
+
+In how many ways can we apply CSS to an HTML document?
+1. Inline CSS
+2. Internal CSS
+3. External CSS
+
+and for every type we can arrange elements in the web page in various ways.
+
+Ways to target an element:
+1. CSS to a tag
+2. CSS to an ID
+3. CSS to a class
+
+e.g.:
+	Inline:    <h1 style="background-color: aqua;">Inline example</h1>
+
+	Internal:  <head>
+	               <style>
+	                   h2 { color: blue; }
+	               </style>
+	           </head>
+
+	External:  <head>
+	               <link rel="stylesheet" href="styles.css">
+	           </head>
+	           styles.css contains:  h3 { background-color: red; }
+
+------------------------------------------------------------------------------------------------------------------------------
+# What is List?
+
+	In HTML there are 3 types of lists:
+	1. Ordered Lists
+	2. Unordered Lists
+	3. Description Lists
+
+	Ordered List (numbered):
+		<ol>
+			<li>HTML</li>
+			<li>CSS</li>
+			<li>JavaScript</li>
+			<li>Python</li>
+		</ol>
+		type="A" or "a" or "I" or "i" or "1" changes the numbering.
+		start="3" makes numbering start at 3.
+
+	Unordered List (bullets):
+		<ul>
+			<li>HTML</li>
+			<li>CSS</li>
+			<li>JavaScript</li>
+			<li>Python</li>
+		</ul>
+
+	Description List:
+		<dl>
+			<dt>HTML</dt>
+			<dd>Hyper Text Markup Language</dd>
+			<dt>CSS</dt>
+			<dd>Cascading Style Sheet</dd>
+			<dt>JS</dt>
+			<dd>Java Script</dd>
+		</dl>
+		<dt> is the term, <dd> is its description.
+
+	Nested list:
+		<ul>
+			<li>Frontend
+				<ul>
+					<li>HTML</li>
+					<li>CSS</li>
+				</ul>
+			</li>
+			<li>Backend</li>
+		</ul>
+
+------------------------------------------------------------------------------------------------------------------------------
+# What is the purpose of "abbr" tag in HTML?
+-> Abbr stands for abbreviation.
+
+Syntax : <abbr title="full form">.....</abbr>
+e.g.:
+	<h3 style="background-color: aqua;">Example for Abbrivation Tag:</h3>
+	<p><abbr title="Hypertext Markup Language">HTML</abbr></p>
+	<abbr title="Cascading Style Sheet">CSS</abbr> <br><br>
+	<abbr title="Java Script">JS</abbr>
+
+Hovering over the text shows the full form.
+
+------------------------------------------------------------------------------------------------------------------------------
+Various Kinds Of tags used to display TEXT in HTML :-
+	<h3>Example for various tags:</h3>
+	<p><s>This is a striked text.</s></p>
+	<strike>This is a striked text.</strike><br><br>
+	<u>This is a underlined text.</u><br><br>
+	<strong>This is a strong text.</strong><br><br>
+	<b>This is a bold text.</b>
+
+	<p>I want to write chemical for water: H<sub>2</sub>O</p>
+	<p>What is the value of 5<sup>2</sup>?</p>
+
+	More text tags:
+	<i>...italic, no extra meaning
+	<em>...italic, emphasised word
+	<del>...deleted text (struck through)
+	<ins>...inserted text (underlined)
+	<mark>...highlighted text
+	<small>...smaller text, e.g. fine print
+
+	Programming text tags:
+	<code>...computer code inside a sentence (e.g. console.log())
+	<kbd>...keyboard keys, e.g. <kbd>Ctrl</kbd>+<kbd>S</kbd>
+	<samp>...sample output of a program
+	<var>...a variable, e.g. <var>x</var> + 2 = 5
+	<time datetime="2026-12-15">15 December 2026</time>
+
+------------------------------------------------------------------------------------------------------------------------------
+Forms in HTML:-
+
+These are used to create Login/Restriction pages, etc...
+e.g.:
+<label>Enter your name</label>
+<input type = "text">
+<label>Enter your password</label>
+<input type = "password">
+
+<button>Click me</button>
+
+	Form structure:
+	<form action="submit.php" method="post">
+		...inputs...
+	</form>
+	action...where the data is sent
+	method="get"...data shows in the URL (used for searches)
+	method="post"...data is hidden (used for logins)
+
+	Label connected to an input:
+	<label for="uname">Username:</label>
+	<input type="text" id="uname" name="username">
+
+	Input types:
+	text, password, email, tel, number, date, color, range, file,
+	checkbox, radio, submit, reset, hidden
+	e.g.:
+	<input type="email">
+	<input type="number" min="1" max="10">
+	<input type="checkbox" name="hobby" value="music"> Music
+	<input type="radio" name="gender" value="male"> Male
+	(radio buttons with the same name form one group)
+
+	Input attributes:
+	placeholder...grey hint text
+	required......cannot submit while empty
+	value.........starting value
+	name..........name the data is sent with
+	id............unique identifier
+	disabled......greyed out, not sent
+	readonly......visible and sent, cannot be edited
+	maxlength.....character limit
+	pattern.......must match a pattern, e.g. pattern="[0-9]{6}"
+	autofocus.....cursor starts here
+	checked.......selected by default
+
+	Textarea (multi-line box):
+	<textarea name="message" rows="4" cols="30" placeholder="Write here"></textarea>
+
+	Select (dropdown):
+	<select name="city" required>
+		<option value="">-- Select --</option>
+		<optgroup label="Andhra Pradesh">
+			<option value="guntur">Guntur</option>
+			<option value="vizag" selected>Visakhapatnam</option>
+		</optgroup>
+	</select>
+	multiple.....allows more than one choice
+
+	Datalist (suggestions):
+	<input list="courses">
+	<datalist id="courses">
+		<option value="HTML">
+		<option value="CSS">
+	</datalist>
+
+	Fieldset and legend (grouping):
+	<fieldset>
+		<legend>Personal Details</legend>
+		<label>Name:</label> <input type="text"><br><br>
+		<label>Age:</label> <input type="number">
+	</fieldset>
+
+	Corrected select (registration.html had an invalid "your" attribute):
+	<select name="country" required>
+		<option value="">Select Country</option>
+		<option value="india">India</option>
+	</select>
+
+-----------------------------------------------------------------------------------------------------------------------------
+Hover Application:-
+Change/Modify/Affect anything when hovering.
+e.g.:
+<style>
+	p:hover{
+		color: red;
+		background-color: aqua;
+	}
+</style>
+
+-----------------------------------------------------------------------------------------------------------------------------
+** Button Creation:-
+	1. Using the button tag - <button></button>
+	2. Using the input tag - <input type="submit" value="....">
+
+	Button types:
+	<button type="submit">...sends the form (default)
+	<button type="reset">...clears the form
+	<button type="button">...does nothing alone, used with JavaScript
+
+	Always write the type inside a form, or the button will submit it.
+
+-----------------------------------------------------------------------------------------------------------------------------
+Semantic and layout tags:
+
+	<header>...top section, logo and title
+	<nav>.....navigation links
+	<main>....main content (one per page)
+	<section>.themed group of content
+	<article>.self-contained content, e.g. a blog post
+	<aside>...side content
+	<footer>..bottom section, copyright and contact
+	<div>.....block container with no meaning
+	<span>....inline container with no meaning
+
+	<div> is a block (full width, new line).
+	<span> is inline (stays in the same line).
+
+	<details>
+		<summary>Click to see the answer</summary>
+		<p>HTML stands for Hyper Text Markup Language.</p>
+	</details>
+
+	<progress value="70" max="100">70%</progress>
+	<meter value="6" min="0" max="10">6 out of 10</meter>
+
+	Other:
+	<span hidden>...hidden element
+	<noscript>...shown when JavaScript is off
+
+-----------------------------------------------------------------------------------------------------------------------------
+Common attributes for any tag:
+
+	id.........unique name for one element, id="header"
+	class......group name, shared by many elements, class="card"
+	style......inline CSS, style="color: red;"
+	title......tooltip on hover
+	lang.......language of content, lang="te"
+	hidden.....hides the element
+	tabindex...keyboard focus order
+	data-*.....custom data for JavaScript, data-id="101"
+
+-----------------------------------------------------------------------------------------------------------------------------
+** SELECTORS (CSS):
+
+	1. Type Selectors:
+		e.g.:
+		<style>
+			p{ color: red; }
+			h1{ color: green; }
+		</style>
+		<h1>Example for Type Selectors.</h1>
+		<p>This is another line for Type Selectors</p>
+		<h2>This is also for selector</h2>
+		(every <p> becomes red, every <h1> becomes green)
+
+	2. Universal Selectors:
+		e.g.:
+		<style>
+			*{ color: red; }
+		</style>
+		<h1>Example for Universal Selectors:</h1>
+		<h2>This is ME</h2>
+		<p>This is You</p>
+		(* selects every element)
+
+	3. ID Selectors:
+		e.g.:
+		<style>
+			#solstice{ color: red; }
+			#somany{ color: green; }
+		</style>
+		<h1 id="solstice">Example for ID Selector:</h1>
+		<h2 id="somany">Another example for ID Selector</h2>
+		(an ID must be unique, selector starts with #)
+
+	4. Class Selector:
+		e.g.:
+		<style>
+			.solstice{ color: red; }
+			.somany{ color: green; }
+		</style>
+		<h1 class="solstice">Example for Class Selector:</h1>
+		<h2 class="somany">Another example for Class Selector</h2>
+		(a class can be shared, selector starts with .)
+
+	5. Pseudo Selector:
+		e.g.:
+		<style>
+			button:hover{ background-color: lightblue; }
+			h2::first-letter{ color: red; font-size: 2em; }
+		</style>
+		<h2>Example for Pseudo Selectors.</h2>
+		<button>Click Me</button>
+		(:hover applies while the mouse is over the element)
+		(::first-letter styles the first letter)
+
+	6. Descendent Selector:
+		e.g.:
+		<style>
+			div p{ color: blue; }
+		</style>
+		<h1>Example for Descendant Selector.</h1>
+		<div>
+			<p>This is a paragraph inside a div.</p>
+			<p>This is another paragraph inside the same div.</p>
+		</div>
+		<p>This is a paragraph outside the div.</p>
+		(only paragraphs inside the div turn blue)
+
+	Other useful selectors:
+		p.intro{ color: green; }          /* only <p class="intro"> */
+		a:visited{ color: purple; }       /* links already clicked */
+		input:focus{ border: 2px solid blue; }
+		li:first-child{ font-weight: bold; }
+
+------------------------------------------------------------------------------------------------------------------------------
+# What is Flex?
+-> Flexbox is a CSS layout used to arrange HTML elements in a row or a column.
+
+Flex is turned on with display: flex on the PARENT element.
+e.g.:
+    .container{
+        display: flex;
+    }
+
+Properties for the PARENT:
+    1. flex-direction.....row (default, left to right) or column (top to bottom)
+    2. justify-content....space along the main direction
+                          flex-start, center, space-between, space-around
+    3. align-items........alignment across the other direction
+                          center, stretch
+    4. gap................space between the items
+    5. flex-wrap..........wrap moves items to a new line when there is no room
+
+Property for the CHILDREN:
+    flex-grow.............how much an item expands to fill free space
+                          flex-grow: 1 makes items share the space equally
+
+e.g. Navigation bar:
+    <style>
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: aqua;
+            padding: 10px;
+        }
+        .navbar a{
+            margin: 0 10px;
+            text-decoration: none;
+            color: black;
+        }
+    </style>
+
+    <div class="navbar">
+        <h2>My Site</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    The logo sits on the left and the links on the right, vertically centred.
+
+Flex vs Grid:
+    Flex arranges items in ONE direction (a row or a column).
+    Grid arranges items in rows AND columns together.
+    Use Flex for navbars and button groups, Grid for full-page layouts.
+
+------------------------------------------------------------------------------------------------------------------------------
+GRID in CSS :-
+	Grid is a layout used to arrange HTML elements in a proper position.
+
+GRID properties :-
+	1. GRID-Template-Rows.......sets the height of each row
+	2. GRID-Template-Columns....sets the width of each column
+	3. GRID-row.................which rows an element occupies
+	4. GRID-column..............which columns an element occupies
+
+e.g.:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Grid Layout</title>
+	<style>
+		.parent{
+			display: grid;
+			grid-template-rows: 10% 80% 10%;
+			grid-template-columns: 15% 70% 15%;
+			height: 100vh;
+		}
+		.header{
+			grid-row: 1/2;
+			grid-column: 1/4;
+			background-color: aqua;
+			color: black;
+			text-align: center;
+		}
+		.leftmenu{
+			grid-row: 2/3;
+			grid-column: 1/2;
+			background-color: yellow;
+			color: black;
+			text-align: center;
+		}
+		.body{
+			grid-row: 2/3;
+			grid-column: 2/3;
+			background-color: rgb(238, 85, 136);
+			color: black;
+			text-align: center;
+		}
+		.rightmenu{
+			grid-row: 2/3;
+			grid-column: 3/4;
+			background-color: rgb(123, 0, 161);
+			color: black;
+			text-align: center;
+		}
+		.footer{
+			grid-row: 3/4;
+			grid-column: 1/4;
+			background-color: rgb(0, 255, 98);
+			color: black;
+			text-align: center;
+		}
+	</style>
+</head>
+<body>
+	<div class="parent">
+		<div class="header">Header</div>
+		<div class="leftmenu">Left Menu</div>
+		<div class="body">Body</div>
+		<div class="rightmenu">Right Menu</div>
+		<div class="footer">Footer</div>
+	</div>
+</body>
+</html>
+
+	To keep a logo in the header cell:
+	<div class="header">
+		<img src="image.jpg" alt="Logo" width="70" height="65">
+		Header
+	</div>
+
+------------------------------------------------------------------------------------------------------------------------------
+GIT & GITHUB NOTES (FULL)
+=========================
+
+GIT:-
+	Full form is Global Information Tracker. GIT is a Distributed Version Controlled System.
+	GITHUB is a software used to store, retrieve, process and exchange the information.
+
+	STEP-1: Download and Install GIT into the system.
+
+	STEP-2: Check the GIT version after successful installation.
+			|->To check the version: First, open command prompt(Windows+R), in the cmd use -->git --version
+
+	STEP-3: Create a folder with the name [Data]. Open the folder with VSCODE. In the VSCODE, open the terminal.
+			*Make sure your terminal is in the CMD mode.
+
+	STEP-4: List of commands used to transfer the data from the Local system to Remote system.
+
+	STEP-5: Create a Repo(Repository). Repo means a folder.
+			We have 2 kinds of Repo -
+				1. Local Repo
+				2. Remote Repo
+
+	STEP-6: List of the commands used in Terminal:
+			1. git init - after using this command, a .md file is created in localrepo. Sometimes this file may be in Hidden mode. Kindly unlock that hidden mode to make that .md file visible.
+			2. git config --global user.name "<username given at the time of GitLab account creation>"
+
+	-------------------------------------------
+	GIT NOTES:
+	In the terminal :
+		1) git init
+		2) git config --global user.name "your-username"
+		3) git config --global user.email "your@email.com"
+		4) git remote add origin <http link from repo> / IF ANY ERRORS, THEN USE ->git remote remove origin. AFTER THIS AGAIN ADD THE REMOTE ORIGIN.
+
+		<NOW CREATE 2-3 Html files>
+
+		5) git add .
+		6) git commit -m "<enter your txt msg>"
+		7) git push -u origin master/main
+
+	Extra commands:
+		git status...shows changed files
+		git log......shows commit history
+		git pull.....downloads changes from the remote repo
+		git clone <link>...copies a remote repo to your computer
+
+	Note: the space in  git config --global user.name "..."  is required.
+
+	---------------------------------------------
+# What is branch in GIT?
+
+ -> branch is a building block.
+
+-----------------------------------------------------------------------------------------------
+
+# How to create a branch?
+
+ -> git branch <nameofthebranch>
+
+	e.g.:
+
+	git branch sib
+
+-----------------------------------------------------------------------------------------------
+
+# How to switch from one branch to another branch?
+
+ -> git checkout <branchname>
+
+-----------------------------------------------------------------------------------------------
+
+# How to merge two or more branches?
+	 
+ -> git merge <nameofthebranch>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
