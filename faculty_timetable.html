@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty timetable</title>
+    <style>
+        h1{
+            color: rgb(29, 107, 107);
+            background-color: rgb(255, 248, 231);
+        }
+        th{
+            color: white;
+            background-color: rgb(29, 107, 107);
+        }
+        .dayname{
+            color: rgb(90, 62, 27);
+            background-color: rgb(243, 227, 181);
+        }
+        .classcell{
+            color: rgb(11, 69, 69);
+            background-color: rgb(217, 242, 239);
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Faculty timetable</h1>
+    <hr>
+
+    <form>
+        <label>Academic year: </label>
+        <select name="year">
+            <option value="2026-2027">2026-2027</option>
+            <option value="2025-2026">2025-2026</option>
+        </select>
+
+        <label>Semester: </label>
+        <select name="semester">
+            <option value="even">Even Sem</option>
+            <option value="odd">Odd Sem</option>
+        </select>
+
+        <button style="background-color: rgb(29, 107, 107); color: white;">Search</button>
+        <input type="reset" value="Reset">
+    </form>
+
+    <h2 style="background-color: aquamarine; color: rgb(29, 107, 107); text-align: center;">Academic Timetable</h2>
+    <p>Showing <b>1-5</b> of <b>5</b> items.</p>
+
+    <table border="1" cellpadding="10" cellspacing="0" style="text-align: center;">
+        <tr>
+            <th>Day</th>
+            <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th>
+        </tr>
+        <!-- Mon -->
+        <tr>
+            <td class="dayname">Mon</td>
+            <td>-</td><td>-</td><td class="classcell">26SC1204E-L - S15 MA - Room C009</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+        <!-- Tue -->
+        <tr>
+            <td class="dayname">Tue</td>
+            <td>-</td><td>-</td><td class="classcell">26SC1204E-L - S15 MA - Room C009</td><td class="classcell">26SC1204E-L - S15 MA - Room C009</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+        <!-- Thu -->
+        <tr>
+            <td class="dayname">Thu</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="classcell">26SC1204E-P - S15 A - Room F607</td><td class="classcell">26SC1204E-P - S15 A - Room F607</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+        <!-- Fri -->
+        <tr>
+            <td class="dayname">Fri</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="classcell">26SC1204E-P - S15 A - Room F406</td><td class="classcell">26SC1204E-P - S15 A - Room F406</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+        <!-- Sat -->
+        <tr>
+            <td class="dayname">Sat</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="classcell">26SC1204E-P - S15 A - Room F107</td><td class="classcell">26SC1204E-P - S15 A - Room F107</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+    </table>
+</body>
+</html>

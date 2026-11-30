@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        /* ---------- Things you already know ---------- */
+        body{
+            background-color: rgb(244, 245, 247);   /* light gray page */
+        }
+        h1{
+            color: rgb(26, 130, 196);               /* blue heading */
+            text-align: center;
+        }
+        .links{
+            text-align: center;                      /* links in the middle */
+        }
+        .links a{
+            color: rgb(176, 0, 32);                  /* dark red links */
+            text-decoration: none;
+        }
+        .links a:hover{
+            text-decoration: underline;
+        }
+        .loginbtn{
+            background-color: rgb(26, 130, 196);     /* blue button */
+            color: white;
+        }
+        .loginbtn:hover{
+            background-color: rgb(20, 100, 155);     /* darker blue on hover */
+        }
+        .captcha{
+            color: rgb(232, 71, 107);                /* pink captcha text */
+        }
+
+        /* ---------- NEW things (only to match the screenshot) ---------- */
+        .card{
+            background-color: white;
+            width: 420px;                            /* box width */
+            padding: 30px;                           /* space inside the box */
+            margin: 30px auto;                       /* auto = put the box in the middle */
+            border: 1px solid lightgray;             /* thin border */
+            border-radius: 10px;                     /* rounded corners */
+            box-shadow: 0 2px 8px gray;              /* soft shadow */
+        }
+        input[type="text"],
+        input[type="password"]{
+            width: 100%;                             /* full width boxes */
+            padding: 12px;
+            border: 1px solid lightgray;
+            border-radius: 6px;
+            box-sizing: border-box;                  /* keeps the box inside the card */
+            font-size: 16px;
+        }
+        .loginbtn{
+            width: 100%;
+            padding: 12px;
+            margin-top: 40px;                        /* gap above the button */
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            box-shadow: 0 3px 6px gray;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Login</h1>
+
+        <form>
+            <input type="text" name="username" placeholder="Enter Username *" required><br><br>
+            <input type="password" name="password" placeholder="Enter Password *" required><br>
+
+            <!-- The captcha (only one) -->
+            <h2 class="captcha"><i>pwogef</i></h2>
+
+            <input type="text" name="captcha" placeholder="Enter verification Code" required>
+
+            <p class="links">
+                <a href="#">Forgot Password?</a>
+                &nbsp;&nbsp; | &nbsp;&nbsp;
+                <a href="#">Parent Registration?</a>
+            </p>
+            <p class="links">
+                <a href="#">MFA Registration?</a>
+            </p>
+
+            <button class="loginbtn">Login</button>
+        </form>
+    </div>
+
+</body>
+</html>
